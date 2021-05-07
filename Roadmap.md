@@ -6,7 +6,7 @@ This page will discuss the current planned items.
 
 We see the division between US and China government is enlarging, but not necessarily for the people from both countries. There should be more possibilities for mutual understanding when it comes to individuals. 
 
-We the people with our free mind, have the rights to decide what information source we intake, the right to have an opinion. That's why I believe in understanding each other, even if we are so different in many ways, there's always a common ground, there're always something that we share.
+We the people with our free mind, have the rights to decide what information source we intake, the right to have an opinion. That's why I believe in people from both sides understanding each other, even if they are so different in many ways, there's always a common ground, there're always something that we share.
 
 It is the information that influences our opinion so much. The first step before we get to mutual understanding, is acknowledging our opinions are biased, the information sources we ingest daily are biased, seeing the power dynamic behind these different information sources, the sponsors and stakeholders behind them.
 
