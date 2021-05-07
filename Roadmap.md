@@ -8,7 +8,7 @@ We see the division between US and China government is enlarging, but not necess
 
 We the people with our free mind, have the rights to decide what information source we intake, the right to have an opinion. That's why I believe in people from both sides understanding each other, even if they are so different in many ways, there's always a common ground, there're always something that we share.
 
-It is the information that influences our opinion so much. The first step before we get to mutual understanding, is acknowledging our opinions are biased, the information sources we ingest daily are biased, seeing the power dynamic behind these different information sources, the sponsors and stakeholders behind them.
+It is the information that influences our opinion so much. The first step before we get to mutual understanding, is acknowledging our opinions are biased, the information sources we ingest daily are biased, seeing the power dynamic behind these different information sources, the sponsors and stakeholders behind them. Then read the information from various sources, and judge by yourself.
 
 We need a platform that accommodates diverse news media groups that includes both sides' perspectives and views. I mainly use Facebook for news, but I can't see China local news there. No China local media groups has official account on Facebook, and I feel the lack of these voices are part of the reason the division enlarges.
 
