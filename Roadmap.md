@@ -35,6 +35,9 @@ To get a sense of what we will be dealing. The most important two parts - scrape
 
 Fetch some posts from a curated collection of news sources. Any limitation that we weren't aware of? What do these news look like?
 
+But first, pick a golang scraper 
+- Better to have great support at html selector and easy to parse the structure.
+
 ### Explore reader platform - what may the community / audience look like?
 
 Let's look at Facebook SDK. Is it possible to achieve what we imagine?
