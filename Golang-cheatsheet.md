@@ -19,6 +19,14 @@ Install dependencies. `-u` means [recursively install all dependencies](https://
 go get -u github.com/aws/aws-lambda-go/lambda
 ```
 
+# What is `context`
+
+TODO
+
+# How goroutine and `channel` works
+
+TODO
+
 # Reference
 
 - [Running lambda in Golang](https://docs.aws.amazon.com/lambda/latest/dg/golang-handler.html)
