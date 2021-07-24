@@ -1,0 +1,24 @@
+# Setting up Golang Dev Environment
+
+```sh
+curl -sSL https://git.io/g-install | sh -s -- zsh
+```
+
+# Scaffolding Project
+
+Create a git module
+
+```sh
+cd /path/to/repo/root/dir
+go mod init github.com/accountName/repoName
+```
+
+Install dependencies. `-u` means [recursively install all dependencies](https://blogs.halodoc.io/go-modules-implementation/) required.
+
+```sh
+go get -u github.com/aws/aws-lambda-go/lambda
+```
+
+# Reference
+
+- [Running lambda in Golang](https://docs.aws.amazon.com/lambda/latest/dg/golang-handler.html)
