@@ -30,6 +30,8 @@ go get -u github.com/aws/aws-lambda-go/lambda
 
 [Freecodecamp: Golang in 7 hours](https://www.youtube.com/watch?v=YS4e4q9oBaU)
 
+[A getting started guide for Go newcomers (2019), as a Github README.md](https://github.com/alco/gostart)
+
 
 # Reference
 
