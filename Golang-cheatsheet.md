@@ -21,11 +21,13 @@ go get -u github.com/aws/aws-lambda-go/lambda
 
 # What is `context`
 
-TODO
+[Great beginner explanation](https://www.youtube.com/watch?v=yXmPkSNByjY).
 
-# How goroutine and `channel` works
 
-TODO
+# How goroutine and `channel` works, and more
+
+[Freecodecamp: Golang in 7 hours](https://www.youtube.com/watch?v=YS4e4q9oBaU)
+
 
 # Reference
 
