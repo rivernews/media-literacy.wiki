@@ -23,6 +23,8 @@ go get -u github.com/aws/aws-lambda-go/lambda
 
 [Great beginner explanation](https://www.youtube.com/watch?v=yXmPkSNByjY).
 
+[Another not bad one](https://www.youtube.com/watch?v=mgJMIZsWfB4)
+
 
 # How goroutine and `channel` works, and more
 
