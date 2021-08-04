@@ -5,6 +5,7 @@
 `Policies` can use the following
 - [SAM policy templates](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-policy-templates.html) that you can reuse.
 - Custom policy
+    - [Principle service list](https://gist.github.com/shortjared/4c1e3fe52bdfa47522cfe5b41e5d6f22)
 ```yaml
 - PolicyName: your-custom-name
   PolicyDocument:
