@@ -13,7 +13,7 @@
       - logs:CreateLogDelivery
     Resource: "*"
 ```
-- Cannot use "Custom policy", see "IAM Assume Role" section.
+- Can NOT use "Custom policy", see "IAM Assume Role" section.
 
 Or you can use `Role`, but then `Policies` will be ignored.
 
