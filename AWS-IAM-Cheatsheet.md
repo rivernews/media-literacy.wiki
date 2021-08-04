@@ -38,3 +38,5 @@ Or you can use `Role`, but then `Policies` will be ignored.
 
 `Policies` -
 - Can NOT use SAM policy templates.
+- Custom policy
+- Custom statement (inline policy)
