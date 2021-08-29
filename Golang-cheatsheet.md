@@ -19,6 +19,12 @@ Install dependencies. `-u` means [recursively install all dependencies](https://
 go get -u github.com/aws/aws-lambda-go/lambda
 ```
 
+To eliminate redundant packages
+
+```sh
+go mod tidy
+```
+
 # What is `context`
 
 [Great beginner explanation](https://www.youtube.com/watch?v=yXmPkSNByjY).
