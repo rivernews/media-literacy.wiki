@@ -25,6 +25,41 @@ To eliminate redundant packages
 go mod tidy
 ```
 
+## Important - project layout (lambda flavor)
+
+```
+Root Directory
+├── go.mod          <---- only one single go.mod for entire project, have `module github.com/accountName/repoName` on top
+├── cmd             <---- all "main" entry point / executable source files
+│   ├── lambda1
+│   │   └── main.go <---- always `package main` on top
+│   └── lambda2
+│       └── main.go
+└── pkg
+    ├── pkg1
+    │   └── pkg1.go <---- convention is `package pkg1` on top, i.e. same as the dir name
+    └── pkg2
+        └── pkg2.go
+
+```
+
+#### How to install dependencies
+
+1. Go to top directory where `go.mod` resides
+1. Run `go get ./...`
+
+#### How to import
+
+To import a function from pkg2:
+1. Capitalize the function name to make it exportable 
+1. Add `import "github.com/accountName/repoName/pkg/pkg2"`
+
+#### How to build
+
+1. Go to `go.mod` directory
+1. Run `go build ./cmd/lambda1`, then run for lambda2, lambda3, ... repetitively. This is important because each `go build` only outputs one executable.
+
+
 # What is `context`
 
 [Great beginner explanation](https://www.youtube.com/watch?v=yXmPkSNByjY).
