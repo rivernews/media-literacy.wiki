@@ -1,0 +1,23 @@
+Different ways to kick off async workloads
+
+```
+async def async_method():
+    pass
+
+await other_async_method_blocking()
+
+# https://stackoverflow.com/questions/62528272/what-does-asyncio-create-task-do
+started_task = asyncio.create_task(async_method())
+# do other I/O bound stuff
+await started_task # i.e. block (join) later when needed
+
+result_or_exception_list = await asyncio.gather(
+    async_method_00(),
+    async_method_01(),
+    async_method_02(),
+    return_exceptions=True
+)
+# e.g. result_or_exception_list = [result, Exception, result]
+# https://stackoverflow.com/questions/30361824/asynchronous-exception-handling-in-python
+# https://stackoverflow.com/questions/54987361/python-asyncio-handling-exceptions-in-gather-documentation-unclear
+```
