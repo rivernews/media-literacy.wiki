@@ -10,6 +10,7 @@ await other_async_method_blocking()
 started_task = asyncio.create_task(async_method())
 # do other I/O bound stuff
 await started_task # i.e. block (join) later when needed
+# join multiple started task - https://docs.python.org/3/library/asyncio-task.html
 
 result_or_exception_list = await asyncio.gather(
     async_method_00(),
