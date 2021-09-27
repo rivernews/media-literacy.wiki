@@ -22,3 +22,7 @@ result_or_exception_list = await asyncio.gather(
 # https://stackoverflow.com/questions/30361824/asynchronous-exception-handling-in-python
 # https://stackoverflow.com/questions/54987361/python-asyncio-handling-exceptions-in-gather-documentation-unclear
 ```
+
+## Using Asyncio in Lambda
+
+See [this SO answer](https://stackoverflow.com/a/56124007/9814131). Some reported that `asyncio.run()` did not work - will get error.
