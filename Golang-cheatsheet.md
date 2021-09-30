@@ -1,7 +1,17 @@
 # Setting up Golang Dev Environment
 
+Use a [Golang version manager](https://github.com/stefanmaric/g).
+
 ```sh
 curl -sSL https://git.io/g-install | sh -s -- zsh
+
+# recommend to set another alias, like ggovm
+```
+
+Then install a Golang version:
+
+```sh
+g install latest
 ```
 
 # Scaffolding Project
@@ -10,8 +20,22 @@ Create a git module
 
 ```sh
 cd /path/to/repo/root/dir
-go mod init github.com/accountName/repoName
+go mod init github.com/accountName/repoName <-- `repoName` can only use [A-Za-z_]
 ```
+
+Writing your first go
+
+```go
+package main // must be `main` for entry point which has a main() func
+
+func main() {
+}
+
+```
+
+Then you can run `go build`, which will by default output executable named as the module name.
+
+But before building, you need -
 
 Install dependencies. `-u` means [recursively install all dependencies](https://blogs.halodoc.io/go-modules-implementation/) required.
 
