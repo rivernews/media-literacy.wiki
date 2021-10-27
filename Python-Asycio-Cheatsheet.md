@@ -23,6 +23,18 @@ result_or_exception_list = await asyncio.gather(
 # https://stackoverflow.com/questions/54987361/python-asyncio-handling-exceptions-in-gather-documentation-unclear
 ```
 
+## See also
+
+```python
+async def async_func():
+    asyncio.sleep(1)
+
+for task in asyncio.as_completed([async_func, async_func, async_func])
+    await task
+```
+
+- [SO](https://stackoverflow.com/questions/56161595/how-to-use-async-for-in-python)
+
 ## Using Asyncio in Lambda
 
 See [this SO answer](https://stackoverflow.com/a/56124007/9814131). Some reported that `asyncio.run()` did not work - will get error.
