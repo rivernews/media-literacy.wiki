@@ -1,6 +1,6 @@
 Different ways to kick off async workloads
 
-```
+```Python 
 async def async_method():
     pass
 
