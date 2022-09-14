@@ -1,6 +1,6 @@
 # Setting up Golang Dev Environment
 
-Use a [Golang version manager](https://github.com/stefanmaric/g). (**update 2022/09: now [goenv](https://github.com/syndbg/goenv/blob/master/INSTALL.md) seems better maintained**)
+Use a [Golang version manager](https://github.com/stefanmaric/g). (~~update 2022/09: now [goner](https://github.com/syndbg/goenv/blob/master/INSTALL.md) seems better maintained, but buggy on M1~~)
 
 ```sh
 curl -sSL https://git.io/g-install | sh -s -- zsh
