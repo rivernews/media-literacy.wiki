@@ -83,6 +83,10 @@ To import a function from pkg2:
 1. Go to `go.mod` directory
 1. Run `go build ./cmd/lambda1`, then run for lambda2, lambda3, ... repetitively. This is important because each `go build` only outputs one executable.
 
+# How to simulate `enum` like that in Python or TypeScript
+
+See [this SO answer](https://stackoverflow.com/a/71934535/9814131). It's not perfect can't prevent other value sometimes, but can give compile error sometimes.
+
 
 # What is `context`
 
